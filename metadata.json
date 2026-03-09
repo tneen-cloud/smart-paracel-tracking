@@ -1,0 +1,5 @@
+{
+  "name": "Taabo Cargo Tracker",
+  "description": "Smart tracking application for Taabo Cargo with AI-powered screenshot analysis and multilingual support.",
+  "requestFramePermissions": []
+}
